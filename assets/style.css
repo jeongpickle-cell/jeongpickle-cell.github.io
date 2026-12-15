@@ -240,8 +240,8 @@ a.chip:hover { text-decoration: none; filter: brightness(.96); }
 .bars { margin: 1.8em 0; }
 .bar-row { display: grid; grid-template-columns: 96px 1fr 74px; align-items: center; gap: 12px; margin: 8px 0; font-size: .88rem; }
 .bar-row .lbl { color: var(--text-soft); }
-.bar-row .track { background: var(--bg-soft); border-radius: 999px; height: 10px; overflow: hidden; }
-.bar-row .fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brand), color-mix(in srgb, var(--brand) 60%, var(--accent))); }
+.bar-row .track { display: block; background: var(--bg-soft); border-radius: 999px; height: 10px; overflow: hidden; }
+.bar-row .fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brand), color-mix(in srgb, var(--brand) 60%, var(--accent))); }
 .bar-row .fill.down { background: linear-gradient(90deg, #c2410c, #ea8a5b); }
 .bar-row .val { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-soft); font-size: .84rem; }
 
