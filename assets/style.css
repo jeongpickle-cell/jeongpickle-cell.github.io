@@ -132,6 +132,7 @@ main > .wrap.narrow { padding-top: 48px; padding-bottom: 24px; }
 
 /* 영어 본문 */
 body.lang-en { letter-spacing: -0.003em; word-break: normal; overflow-wrap: break-word; }
+body.lang-en .chip { letter-spacing: 0; }
 body.lang-en .bar-row { grid-template-columns: 108px 1fr 74px; }
 body.lang-en .post-body, body.lang-en .hero-sub { line-height: 1.8; }
 body.lang-en .post-body table { min-width: 640px; font-size: .88rem; }
@@ -181,7 +182,7 @@ body.lang-en .post-body th small { white-space: nowrap; }
 .chip {
   background: var(--brand-soft); color: var(--brand-ink);
   font-weight: 700; font-size: .76rem; letter-spacing: .01em;
-  padding: 4px 9px; border-radius: 7px;
+  padding: 4px 12px; border-radius: 7px; flex: none;
 }
 a.chip:hover { text-decoration: none; filter: brightness(.96); }
 .dot { color: var(--line); }
