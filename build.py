@@ -172,6 +172,13 @@ def cat_desc(cat: dict, lang: str) -> str:
     return cat["desc"] if lang == "ko" else cat.get("desc_en", cat["desc"])
 
 
+def count_label(lang: str, n: int) -> str:
+    """글 수 표기. 한국어 '3편', 영어 '1 post'/'3 posts'."""
+    if lang == "ko":
+        return f"{n}편"
+    return f"{n} post" if n == 1 else f"{n} posts"
+
+
 # ---------------------------------------------------------------- 경로 도우미
 def url_for(path: str) -> str:
     """절대 URL (path는 / 로 시작)."""
@@ -533,7 +540,7 @@ def render_index(lang: str, posts: list[dict]) -> str:
     cat_cards = "\n".join(
         f"""<a class="cat-card" href="{L(lang, f"/categories/{c['slug']}/")}">
   <strong>{esc(cat_name(c, lang))}</strong>
-  <span>{esc(t(lang, 'count', n=len([p for p in posts if p['category'] == c['slug']])))}</span>
+  <span>{esc(count_label(lang, len([p for p in posts if p['category'] == c['slug']])))}</span>
   <p>{esc(cat_desc(c, lang))}</p>
 </a>"""
         for c in SITE["categories"]
@@ -617,7 +624,7 @@ def render_categories(lang: str, posts: list[dict]) -> str:
         )
         blocks.append(
             f"""<section class="cat-block" id="{c['slug']}">
-  <h2><a href="{L(lang, f"/categories/{c['slug']}/")}">{esc(cat_name(c, lang))}</a> <small>{esc(t(lang, 'count', n=len(items)))}</small></h2>
+  <h2><a href="{L(lang, f"/categories/{c['slug']}/")}">{esc(cat_name(c, lang))}</a> <small>{esc(count_label(lang, len(items)))}</small></h2>
   <p class="muted">{esc(cat_desc(c, lang))}</p>
   <ul class="plain-list">{lis or f'<li class="muted">{esc(t(lang, "empty"))}</li>'}</ul>
 </section>"""
