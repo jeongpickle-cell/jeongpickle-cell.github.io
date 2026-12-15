@@ -70,6 +70,7 @@ img, svg { max-width: 100%; height: auto; }
 
 .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 .wrap.narrow { max-width: 760px; }
+main > .wrap.narrow { padding-top: 48px; padding-bottom: 24px; }
 
 /* 헤더 */
 .site-head {
