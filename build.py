@@ -11,6 +11,7 @@ content/site.json     : 사이트 설정과 카테고리
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -28,6 +29,15 @@ SITE_NAME = SITE["name"]
 AUTHOR = SITE["author"]
 CATEGORIES = {c["slug"]: c for c in SITE["categories"]}
 WEEKDAYS = ["월", "화", "수", "목", "금", "토", "일"]
+
+
+def asset_ver(name: str) -> str:
+    """에셋 캐시 무효화용 짧은 해시."""
+    p = ROOT / "assets" / name
+    return hashlib.sha1(p.read_bytes()).hexdigest()[:8] if p.exists() else "0"
+
+
+CSS_VER = asset_ver("style.css")
 
 META_RE = re.compile(r"^\s*<!--meta\s*(\{.*?\})\s*meta-->", re.S)
 
@@ -126,7 +136,7 @@ def layout(
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="theme-color" content="#0b5fd0">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE_NAME)}" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css">{head_extra}
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">{head_extra}
 {jsonld}
 </head>
 <body>
@@ -477,7 +487,7 @@ Sitemap: {SITE_URL}/sitemap.xml
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>페이지를 찾을 수 없습니다 | {SITE_NAME}</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="/assets/style.css"></head>
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VER}"></head>
 <body><main id="main"><div class="wrap narrow" style="padding:96px 20px;text-align:center">
 <p class="kicker">404</p>
 <h1>페이지를 찾을 수 없습니다</h1>
