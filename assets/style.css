@@ -134,6 +134,9 @@ main > .wrap.narrow { padding-top: 48px; padding-bottom: 24px; }
 body.lang-en { letter-spacing: -0.003em; word-break: normal; overflow-wrap: break-word; }
 body.lang-en .bar-row { grid-template-columns: 108px 1fr 74px; }
 body.lang-en .post-body, body.lang-en .hero-sub { line-height: 1.8; }
+body.lang-en .post-body table { min-width: 640px; font-size: .88rem; }
+body.lang-en .post-body td small,
+body.lang-en .post-body th small { white-space: nowrap; }
 
 /* 히어로 */
 .hero { padding: 56px 0 12px; }
