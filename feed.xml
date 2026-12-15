@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>EV 브리핑 — 매일 하나씩, 세계 전기차 소식</title>
+    <link>https://jeongpickle-cell.github.io/</link>
+    <atom:link href="https://jeongpickle-cell.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>매일 하나씩 세계 전기차(EV) 소식을 정리하는 블로그. 글로벌 판매·점유율, 각국 정책과 규제, 배터리·충전 기술, 신차와 자율주행까지 숫자와 출처로 확인해 읽기 쉽게 정리합니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Tue, 15 Dec 2026 17:50:20 +0900</lastBuildDate>
+    <item>
+      <title>EU, 2035년 엔진 금지 완화 표결… 11월 세계 전기차 판매는 226만 대로 올해 최고</title>
+      <link>https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:20:00 +0900</pubDate>
+      <category>데일리 브리핑</category>
+      <description>12월 15일 밤(한국시간) EU 의회가 2035년 신차 CO2 감축 목표를 100%에서 87.5%로 낮추는 협상안을 표결한다. 같은 시기 11월 세계 전기차 판매는 226만 대로 2026년 월간 최고치를 찍었다. 표결의 실제 의미와 숫자로 본 판도를 함께 정리했다.</description>
+    </item>
+  </channel>
+</rss>
