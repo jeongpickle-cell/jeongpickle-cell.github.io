@@ -1,13 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jeongpickle-cell.github.io/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/daily/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/market/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/policy/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/tech/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/categories/models/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/about/</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/privacy/</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jeongpickle-cell.github.io/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/daily/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/daily/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/daily/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/daily/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/daily/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/daily/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/daily/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/daily/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/market/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/market/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/market/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/market/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/market/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/market/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/market/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/market/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/policy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/policy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/policy/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/policy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/policy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/policy/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/tech/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/tech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/tech/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/tech/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/tech/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/tech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/tech/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/tech/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/categories/models/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/models/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/models/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/categories/models/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/categories/models/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/categories/models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/categories/models/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/about/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/about/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+  </url>
+  <url>
+    <loc>https://jeongpickle-cell.github.io/en/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jeongpickle-cell.github.io/en/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeongpickle-cell.github.io/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/"/>
+  </url>
 </urlset>

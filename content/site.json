@@ -13,27 +13,40 @@
     {
       "slug": "daily",
       "name": "데일리 브리핑",
-      "desc": "그날의 세계 전기차 뉴스를 한 편으로 정리한 글. 정책·판매·기술 소식을 한 번에 봅니다."
+      "desc": "그날의 세계 전기차 뉴스를 한 편으로 정리한 글. 정책·판매·기술 소식을 한 번에 봅니다.",
+      "name_en": "Daily briefing",
+      "desc_en": "One post a day rounding up the world's EV news — policy, sales and technology in a single read."
     },
     {
       "slug": "market",
       "name": "시장·판매",
-      "desc": "월별 글로벌 판매량, 브랜드별 점유율, 지역 시장의 성장과 둔화를 숫자로 정리합니다."
+      "desc": "월별 글로벌 판매량, 브랜드별 점유율, 지역 시장의 성장과 둔화를 숫자로 정리합니다.",
+      "name_en": "Market & sales",
+      "desc_en": "Monthly global sales volumes, brand-level market share, and where regional markets are growing or slowing."
     },
     {
       "slug": "policy",
       "name": "정책·규제",
-      "desc": "EU CO2 규제, 미국 세액공제, 관세와 보조금처럼 전기차 수요를 움직이는 제도를 다룹니다."
+      "desc": "EU CO2 규제, 미국 세액공제, 관세와 보조금처럼 전기차 수요를 움직이는 제도를 다룹니다.",
+      "name_en": "Policy & regulation",
+      "desc_en": "The rules that move EV demand: EU CO2 standards, US tax credits, tariffs and subsidies."
     },
     {
       "slug": "tech",
       "name": "기술·배터리",
-      "desc": "배터리 사용량과 화학 조성, 충전 인프라, 원가와 공급망 등 기술 측면의 변화를 봅니다."
+      "desc": "배터리 사용량과 화학 조성, 충전 인프라, 원가와 공급망 등 기술 측면의 변화를 봅니다.",
+      "name_en": "Technology & batteries",
+      "desc_en": "Battery deployment and chemistry, charging infrastructure, costs and supply chains."
     },
     {
       "slug": "models",
       "name": "신차·브랜드",
-      "desc": "신차 발표와 가격, 브랜드별 전동화 전략, 로보택시·자율주행 서비스까지 다룹니다."
+      "desc": "신차 발표와 가격, 브랜드별 전동화 전략, 로보택시·자율주행 서비스까지 다룹니다.",
+      "name_en": "New models & brands",
+      "desc_en": "Model launches and prices, brand electrification strategies, robotaxis and autonomous driving services."
     }
-  ]
+  ],
+  "tagline_en": "World EV news, one story a day",
+  "description_en": "A daily blog on the global electric vehicle industry: worldwide sales and market share, policy and regulation, battery and charging technology, new models and autonomous driving — explained with sourced numbers, one story at a time.",
+  "author_note_en": "An office worker who follows EVs and the energy transition closely. Every morning I read the original overseas reporting and market research, and keep only the numbers that check out."
 }

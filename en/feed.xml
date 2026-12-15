@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>EV Briefing — World EV news, one story a day</title>
+    <link>https://jeongpickle-cell.github.io/en/</link>
+    <atom:link href="https://jeongpickle-cell.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A daily blog on the global electric vehicle industry: worldwide sales and market share, policy and regulation, battery and charging technology, new models and autonomous driving — explained with sourced numbers, one story at a time.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 18:07:04 +0900</lastBuildDate>
+    <item>
+      <title>EU votes to soften its 2035 engine ban as November EV sales hit a 2026 high of 2.26 million</title>
+      <link>https://jeongpickle-cell.github.io/en/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/en/posts/2026-12-15-eu-2035-co2-vote-and-november-global-ev-sales/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:20:00 +0900</pubDate>
+      <category>Daily briefing</category>
+      <description>The European Parliament votes tonight (Korea time) on a negotiating position that would lower the 2035 new-car CO2 target from 100% to 87.5%. In the same week, global EV sales reached 2.26 million in November, the highest month of 2026. Here is what the vote actually decides, and what the numbers say about the market.</description>
+    </item>
+  </channel>
+</rss>
