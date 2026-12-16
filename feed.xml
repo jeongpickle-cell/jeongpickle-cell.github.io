@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>매일 하나씩 세계 전기차(EV) 소식을 정리하는 블로그. 글로벌 판매·점유율, 각국 정책과 규제, 배터리·충전 기술, 신차와 자율주행까지 숫자와 출처로 확인해 읽기 쉽게 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:09:48 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:09:25 +0900</lastBuildDate>
+    <item>
+      <title>EU &#x27;메이드 인 유럽&#x27; 최종안서 한국산 부품 빠졌다… 17일 회원국 표결</title>
+      <link>https://jeongpickle-cell.github.io/posts/2026-12-17-eu-made-in-europe-drops-korean-parts/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/posts/2026-12-17-eu-made-in-europe-drops-korean-parts/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:20:00 +0900</pubDate>
+      <category>정책·규제</category>
+      <description>아일랜드 의장국이 12월 16일 산업가속화법 6차 수정안을 회람했습니다. 영국·EFTA산 전기차는 &#x27;유럽산&#x27;으로 인정하지만 한국·일본산 부품은 우대 대상에서 빠졌고, 17일 회원국 대사 표결이 분수령입니다. 같은 주 현대차와 GM은 5종 신차 공동 개발을 접었고, 중국은 11월 배터리 설치량 123.3GWh로 사상 처음 100GWh를 넘었습니다.</description>
+    </item>
     <item>
       <title>유럽의회, 2035년 CO₂ 목표 87.5%로 가결… &#x27;메이드 인 유럽&#x27;서 한국산 배터리는 빠졌다</title>
       <link>https://jeongpickle-cell.github.io/posts/2026-12-16-eu-co2-vote-result-and-made-in-europe/</link>
