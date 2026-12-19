@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily blog on the global electric vehicle industry: worldwide sales and market share, policy and regulation, battery and charging technology, new models and autonomous driving — explained with sourced numbers, one story at a time.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:08:48 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:05:03 +0900</lastBuildDate>
+    <item>
+      <title>BMW confirms charging power cuts after repeated fast charging as Jaguar makes the I-Pace&#x27;s 90% cap permanent</title>
+      <link>https://jeongpickle-cell.github.io/en/posts/2026-12-20-bmw-charging-derate-jaguar-ipace-cap-byd-1500kw/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/en/posts/2026-12-20-bmw-charging-derate-jaguar-ipace-cap-byd-1500kw/</guid>
+      <pubDate>Sun, 20 Dec 2026 07:05:00 +0900</pubDate>
+      <category>Technology &amp; batteries</category>
+      <description>BMW has confirmed that its sixth-generation battery protection can temporarily lower charging power after repeated high-power fast charging. Jaguar is making the 90% charge cap on the I-Pace permanent over fire risk, while BYD has opened a 1,500 kW flash charger in the UK.</description>
+    </item>
     <item>
       <title>EU &#x27;Made in Europe&#x27; meeting called off again as France, Germany and Italy propose dropping Korean and Japanese parts</title>
       <link>https://jeongpickle-cell.github.io/en/posts/2026-12-19-eu-made-in-europe-meeting-called-off-three-capitals-plan/</link>
