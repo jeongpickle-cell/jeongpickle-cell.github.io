@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily blog on the global electric vehicle industry: worldwide sales and market share, policy and regulation, battery and charging technology, new models and autonomous driving — explained with sourced numbers, one story at a time.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:05:03 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:09:09 +0900</lastBuildDate>
+    <item>
+      <title>EU and UK set to delay post-Brexit EV origin rules by two years, averting 10% tariffs</title>
+      <link>https://jeongpickle-cell.github.io/en/posts/2026-12-21-eu-uk-ev-rules-of-origin-two-year-delay/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/en/posts/2026-12-21-eu-uk-ev-rules-of-origin-two-year-delay/</guid>
+      <pubDate>Mon, 21 Dec 2026 07:05:00 +0900</pubDate>
+      <category>Policy &amp; regulation</category>
+      <description>The EU and UK are expected to give final approval on 21 December to a two-year postponement of the stricter EV rules of origin due to start on 1 January 2027, letting 2026 supplier declarations support tariff-free trade until the end of 2028. The backdrop is Europe&#x27;s slow battery build-out and its reliance on Korean and Chinese cells (94%).</description>
+    </item>
     <item>
       <title>BMW confirms charging power cuts after repeated fast charging as Jaguar makes the I-Pace&#x27;s 90% cap permanent</title>
       <link>https://jeongpickle-cell.github.io/en/posts/2026-12-20-bmw-charging-derate-jaguar-ipace-cap-byd-1500kw/</link>
