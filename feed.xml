@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>매일 하나씩 세계 전기차(EV) 소식을 정리하는 블로그. 글로벌 판매·점유율, 각국 정책과 규제, 배터리·충전 기술, 신차와 자율주행까지 숫자와 출처로 확인해 읽기 쉽게 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:09:09 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:09:41 +0900</lastBuildDate>
+    <item>
+      <title>EU·영국, 전기차 관세 유예 21일 최종 발효… 같은 날 &#x27;메이드 인 유럽&#x27;은 또 무산</title>
+      <link>https://jeongpickle-cell.github.io/posts/2026-12-22-eu-uk-ev-tariff-delay-made-in-europe-deadlock/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/posts/2026-12-22-eu-uk-ev-tariff-delay-made-in-europe-deadlock/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:05:00 +0900</pubDate>
+      <category>정책·규제</category>
+      <description>EU와 영국이 21일(현지시간) 파트너십위원회에서 전기차 원산지 규정 유예 결정(제2/2026호)을 채택해 같은 날 발효했습니다. 2026년 공급업체 신고서로 2028년 말까지 원산지를 증명할 수 있게 됐고, 같은 날 EU 회원국들은 &#x27;메이드 인 유럽&#x27;과 CO₂ 개정 협상 권한에도 합의하지 못해 내년 리투아니아 의장국으로 넘겼습니다.</description>
+    </item>
     <item>
       <title>EU·영국, 전기차 10% 관세 앞두고 원산지 규정 2년 유예… 21일 최종 승인</title>
       <link>https://jeongpickle-cell.github.io/posts/2026-12-21-eu-uk-ev-rules-of-origin-two-year-delay/</link>
