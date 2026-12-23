@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>매일 하나씩 세계 전기차(EV) 소식을 정리하는 블로그. 글로벌 판매·점유율, 각국 정책과 규제, 배터리·충전 기술, 신차와 자율주행까지 숫자와 출처로 확인해 읽기 쉽게 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:12:53 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:04:55 +0900</lastBuildDate>
+    <item>
+      <title>테슬라, 운전대 없는 &#x27;사이버캡&#x27; 첫 개인 고객 인도… 2만 9,990달러·월 299달러</title>
+      <link>https://jeongpickle-cell.github.io/posts/2026-12-24-tesla-cybercab-first-private-delivery/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/posts/2026-12-24-tesla-cybercab-first-private-delivery/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:05:00 +0900</pubDate>
+      <category>신차·브랜드</category>
+      <description>테슬라가 23일(현지시간) 운전대와 페달이 없는 2인승 자율주행 전기차 &#x27;사이버캡&#x27;을 오스틴의 개인 고객 맷 홀름에게 처음 인도했습니다. 차량은 기가팩토리 텍사스에서 홀름의 집까지 스스로 주행했고, 가격은 2만 9,990달러에 월 299달러 자율주행 구독료가 별도입니다. 미국 도로교통안전국(NHTSA)의 안전기준 인증 조사는 진행 중입니다.</description>
+    </item>
     <item>
       <title>EU 전기차 11월 사상 첫 30만 대 돌파… 신차 31.9%, 하이브리드와 0.7%p 차</title>
       <link>https://jeongpickle-cell.github.io/posts/2026-12-23-eu-ev-november-record-300000-chinese-brands-surge/</link>
