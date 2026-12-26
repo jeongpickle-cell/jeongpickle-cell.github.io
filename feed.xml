@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>매일 하나씩 세계 전기차(EV) 소식을 정리하는 블로그. 글로벌 판매·점유율, 각국 정책과 규제, 배터리·충전 기술, 신차와 자율주행까지 숫자와 출처로 확인해 읽기 쉽게 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:18:09 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:13:41 +0900</lastBuildDate>
+    <item>
+      <title>중국, 2027년 리튬배터리 생산능력 조절 첫 명시… 내년 1월 수출 환급 폐지</title>
+      <link>https://jeongpickle-cell.github.io/posts/2026-12-27-china-2027-lithium-battery-capacity-controls/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/posts/2026-12-27-china-2027-lithium-battery-capacity-controls/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:00 +0900</pubDate>
+      <category>정책·규제</category>
+      <description>중국 공업정보화부(MIIT)가 2027년 중점 과제로 태양광·리튬배터리 생산능력 조절을 처음 명시했습니다. 감산 규모나 기업별 할당량, 시행 일정은 공개하지 않았고, 내년 1월 1일부터 배터리 수출 부가가치세 환급이 폐지되며 9월에는 리튬이온배터리 소비세가 4%로 오릅니다.</description>
+    </item>
     <item>
       <title>혼다, 닛산 지분 &#x27;수%&#x27; 인수 검토… 조건은 혼다·GS유아사 EV 배터리 공장 투자</title>
       <link>https://jeongpickle-cell.github.io/posts/2026-12-26-honda-nissan-stake-ev-battery-shiga-plant/</link>
