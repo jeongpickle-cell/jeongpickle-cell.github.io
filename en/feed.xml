@@ -6,7 +6,15 @@
     <atom:link href="https://jeongpickle-cell.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily blog on the global electric vehicle industry: worldwide sales and market share, policy and regulation, battery and charging technology, new models and autonomous driving — explained with sourced numbers, one story at a time.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:16:17 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:21:25 +0900</lastBuildDate>
+    <item>
+      <title>Trump signs 15-year ban on Chinese vehicles — from January 1, cars, software and parts are blocked in stages</title>
+      <link>https://jeongpickle-cell.github.io/en/posts/2027-01-01-us-connected-vehicle-security-act-china-car-ban/</link>
+      <guid isPermaLink="true">https://jeongpickle-cell.github.io/en/posts/2027-01-01-us-connected-vehicle-security-act-china-car-ban/</guid>
+      <pubDate>Fri, 01 Jan 2027 07:20:00 +0900</pubDate>
+      <category>Policy &amp; regulation</category>
+      <description>President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) on 30 December, barring the import, manufacture and sale in the United States of vehicles and connected software and hardware tied to China, Russia, Iran and North Korea. The vehicle ban takes effect on 1 January 2027, software is covered from model year 2027, connectivity hardware from 2030 and battery management electronics from model year 2032, while the Chinese ownership threshold tightens from more than 25% through 2029 to more than 20% from 2030.</description>
+    </item>
     <item>
       <title>Samsung SDI buys out Stellantis in StarPlus Energy for 1.08 trillion won, running two US battery plants alone</title>
       <link>https://jeongpickle-cell.github.io/en/posts/2026-12-31-samsung-sdi-starplus-stellantis-full-ownership/</link>
